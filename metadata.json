@@ -1,0 +1,6 @@
+{
+  "name": "NovaMind AI",
+  "description": "Production-ready AI assistant powered by Gemini for intelligent chat, natural voice, vision, code analysis, document processing, and study tools.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
